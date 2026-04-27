@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+    <meta charset="UTF-8">
+    <title>Registro de Donantes</title>
+</head>
+<body>
+    <h2>Formulario de Registro de Donantes</h2>
+    
+    <form action="/registrar" method="POST">
+        <label for="nombre">Nombre Completo:</label><br>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej: Manuel Carvajal" required><br><br>
+
+        <label for="correo">Correo Electrónico:</label><br>
+        <input type="email" id="correo" name="correo" required><br><br>
+
+        <label for="tipo_sangre">Tipo de Sangre:</label><br>
+        <select id="tipo_sangre" name="tipo_sangre">
+            <option value="o+">O+</option>
+            <option value="o-">O-</option>
+            <option value="a+">A+</option>
+            <option value="a-">A-</option>
+            <option value="b+">B+</option>
+            <option value="b-">B-</option>
+            <option value="ab+">AB+</option>
+            <option value="ab-">AB-</option>
+        </select><br><br>
+
+        <button type="submit">Registrarme</button>
+    </form>
+</body>
+</html>
